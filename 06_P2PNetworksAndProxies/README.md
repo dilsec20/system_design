@@ -2,6 +2,10 @@
 
 **Asked in:** Airtel, Credflow
 
+## 📊 Visual Flowchart
+
+![P2P Networks & Proxies Flowchart](./images/p2p_proxies_flowchart.png)
+
 ## P2P Networks and Proxies: 4 Notes
 
 ### Note 1: Proxy Servers (Forward Proxy)

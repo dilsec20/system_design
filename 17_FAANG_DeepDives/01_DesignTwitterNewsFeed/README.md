@@ -2,6 +2,10 @@
 
 **Frequently Asked at:** Meta (Facebook), Amazon, Google, Twitter, Microsoft
 
+## 📊 Visual Flowchart
+
+![Design Twitter/X News Feed Flowchart](./images/twitter_design_flowchart.png)
+
 ---
 
 ## 1. Requirements Clarification

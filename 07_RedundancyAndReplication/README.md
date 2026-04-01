@@ -2,6 +2,10 @@
 
 **Asked in:** Adobe, Google Inc, +1
 
+## 📊 Visual Flowchart
+
+![Redundancy & Replication Flowchart](./images/redundancy_replication_flowchart.png)
+
 ## Redundancy and Replication: 2 Notes
 
 ### Note 1: What is Redundancy?

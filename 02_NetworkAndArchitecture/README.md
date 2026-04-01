@@ -2,6 +2,10 @@
 
 **Asked in:** Amazon, Credflow, +1
 
+## 📊 Visual Flowchart
+
+![Network & Architecture Flowchart](./images/network_architecture_flowchart.png)
+
 ## Network and Architecture: 3 Notes
 
 ### Note 1: ISO/OSI Network Model

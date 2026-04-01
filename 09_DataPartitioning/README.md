@@ -2,6 +2,10 @@
 
 **Asked in:** Amazon, Disney + Hotstar
 
+## 📊 Visual Flowchart
+
+![Data Partitioning Strategies Flowchart](./images/data_partitioning_flowchart.png)
+
 ## Data Partitioning: 2 Notes
 
 ### Note 1: What is Data Partitioning?

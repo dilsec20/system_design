@@ -2,6 +2,10 @@
 
 **Asked in:** Algo8, Amazon, +1
 
+## 📊 Visual Flowchart
+
+![Web Server Architecture Flowchart](./images/webserver_flowchart.png)
+
 ## Web Server: 2 Notes
 
 ### Note 1: What is a Web Server?

@@ -2,6 +2,10 @@
 
 **Asked in:** Bajaj Electricals Ltd, DRDO (Ministry of Defence, Govt. of India)
 
+## 📊 Visual Flowchart
+
+![CAP Theorem Flowchart](./images/cap_theorem_flowchart.png)
+
 ## CAP Theorem: 2 Notes
 
 ### Note 1: The Definition of CAP

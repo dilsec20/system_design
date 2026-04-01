@@ -2,6 +2,10 @@
 
 **Asked in:** VMware Inc, American Express
 
+## 📊 Visual Flowchart
+
+![Databases & Message Queues Flowchart](./images/databases_mq_flowchart.png)
+
 ## Databases and Message Queues: 3 Notes
 
 ### Note 1: SQL vs NoSQL Databases

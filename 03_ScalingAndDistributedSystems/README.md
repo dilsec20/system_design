@@ -2,6 +2,10 @@
 
 **Asked in:** Facebook, Microsoft, +1
 
+## 📊 Visual Flowchart
+
+![Scaling & Distributed Systems Flowchart](./images/scaling_distributed_flowchart.png)
+
 ## Scaling and Distributed Systems: 3 Notes
 
 ### Note 1: Distributed Systems Characteristics

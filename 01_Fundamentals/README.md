@@ -2,6 +2,10 @@
 
 **Asked in:** VMware Inc, Housing.com, +1
 
+## 📊 Visual Flowchart
+
+![System Design Fundamentals Flowchart](./images/fundamentals_flowchart.png)
+
 ## Fundamentals: 4 Notes
 
 ### Note 1: What is System Design?

@@ -2,6 +2,10 @@
 
 **Asked in:** Adobe, JUSPAY, +1
 
+## 📊 Visual Flowchart
+
+![Polling, Long Polling & WebSockets Flowchart](./images/polling_flowchart.png)
+
 ## Polling: 3 Notes
 
 ### Note 1: Standard (Short) Polling

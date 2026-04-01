@@ -2,6 +2,10 @@
 
 **Asked in:** Amazon, Twitter, +1
 
+## 📊 Visual Flowchart
+
+![Load Balancing Architecture Flowchart](./images/load_balancing_flowchart.png)
+
 ## Load Balancing: 2 Notes
 
 ### Note 1: What is a Load Balancer (LB)?

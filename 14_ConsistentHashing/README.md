@@ -2,6 +2,10 @@
 
 **Asked in:** Zomato
 
+## 📊 Visual Flowchart
+
+![Consistent Hashing Flowchart](./images/consistent_hashing_flowchart.png)
+
 ## Consistent Hashing: 2 Notes
 
 ### Note 1: The Problem with Traditional Hashing in Distributed Caches

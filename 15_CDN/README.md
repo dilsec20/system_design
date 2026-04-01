@@ -2,6 +2,10 @@
 
 **Asked in:** Amazon, Amazon, +1
 
+## 📊 Visual Flowchart
+
+![CDN Flowchart](./images/cdn_flowchart.png)
+
 ## CDN: 2 Notes
 
 ### Note 1: What is a CDN?

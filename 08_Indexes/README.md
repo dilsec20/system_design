@@ -2,6 +2,10 @@
 
 **Asked in:** HSBC, Amazon, +1
 
+## 📊 Visual Flowchart
+
+![Database Indexes Flowchart](./images/indexes_flowchart.png)
+
 ## Indexes: 2 Notes
 
 ### Note 1: What is a Database Index?

@@ -2,6 +2,10 @@
 
 **Asked in:** JUSPAY, Accolite, +1
 
+## 📊 Visual Flowchart
+
+![Sharding & Caching Strategies Flowchart](./images/sharding_caching_flowchart.png)
+
 ## Sharding and Caching: 4 Notes
 
 ### Note 1: Database Sharding (Horizontal Partitioning)
